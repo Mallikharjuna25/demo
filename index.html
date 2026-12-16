@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Arjun Rao — Web Designer & UI/UX Creator crafting expressive, high-contrast editorial websites and scalable design systems.">
+    <meta name="theme-color" content="#131315">
+    <title>Arjun Rao — Creative Portfolio</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23131315'/%3E%3Crect x='3' y='3' width='58' height='58' rx='10' fill='none' stroke='%2300873A' stroke-width='3'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%2343C265'%3EAR%3C/text%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#00873A',
+                        'on-primary': '#FFFFFF',
+                        'primary-container': '#005320',
+                        'on-primary-container': '#C5FFC8',
+                        'primary-accent': '#43C265',
+                        'secondary': '#3B6842',
+                        'on-secondary': '#FFFFFF',
+                        'background': '#131315',
+                        'on-background': '#F3F0F2',
+                        'surface': '#131315',
+                        'surface-lowest': '#0E0E10',
+                        'surface-low': '#1B1B1D',
+                        'surface-container': '#201F21',
+                        'surface-high': '#2A2A2C',
+                        'on-surface': '#F3F0F2',
+                        'on-surface-muted': '#ADAAAD',
+                        'outline': '#474649',
+                        'outline-variant': '#2A2A2C',
+                        'error': '#FFB4AB',
+                        'on-error': '#690005',
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        'DEFAULT': '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '16px',
+                        'gutter-lg': '24px',
+                        'gutter-xl': '32px',
+                        'section': '48px',
+                        'page-margin': '32px',
+                    },
+                    fontFamily: {
+                        'display': ['"Anton"', 'sans-serif'],
+                        'headline': ['"Anton"', 'sans-serif'],
+                        'title': ['"Lexend"', 'sans-serif'],
+                        'script': ['"Caveat"', 'sans-serif'],
+                        'body': ['"Lexend"', 'sans-serif'],
+                        'label': ['"Lexend"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'display-hero': ['160px', { lineHeight: '144px', letterSpacing: '2px', fontWeight: '400' }],
+                        'display-hero-mobile': ['56px', { lineHeight: '56px', letterSpacing: '1px', fontWeight: '400' }],
+                        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '1px', fontWeight: '400' }],
+                        'display-lg-mobile': ['36px', { lineHeight: '40px', letterSpacing: '0.5px', fontWeight: '400' }],
+                        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '0.5px', fontWeight: '400' }],
+                        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+                        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '400' }],
+                        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+                        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '600' }],
+                        'script-accent': ['32px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+                        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+                        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+                        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '150ms',
+                        'surface-enter': '250ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600&amp;family=Lexend:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        /* Editorial subtle grid overlay for hero backdrop */
+        .bg-editorial-grid {
+            background-image:
+                linear-gradient(to right, rgba(42, 42, 44, 0.28) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(42, 42, 44, 0.28) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+
+        /* Accessible focus ring */
+        :focus-visible {
+            outline: 2px solid #43C265;
+            outline-offset: 2px;
+        }
+
+        /* Smooth modal panel entrance */
+        .modal-backdrop {
+            transition: opacity 200ms cubic-bezier(0.2, 0, 0, 1);
+        }
+
+        .modal-panel {
+            transition: transform 250ms cubic-bezier(0.2, 0, 0, 1), opacity 250ms cubic-bezier(0.2, 0, 0, 1);
+        }
+
+        .modal-backdrop[data-state="closed"] {
+            opacity: 0;
+        }
+
+        .modal-backdrop[data-state="closed"] .modal-panel {
+            opacity: 0;
+            transform: translateY(12px) scale(0.98);
+        }
+
+        .modal-backdrop[data-state="open"] {
+            opacity: 1;
+        }
+
+        .modal-backdrop[data-state="open"] .modal-panel {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* Custom dark scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0E0E10;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #2A2A2C;
+            border-radius: 9999px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00873A;
+        }
+
+        /* GlowCursor full-viewport WebGL2 overlay */
+        .glow-cursor-overlay {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 60;
+        }
+
+        .glow-cursor__canvas {
+            position: absolute;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+    <div id="glow-cursor-overlay" class="glow-cursor-overlay" aria-hidden="true">
+        <canvas id="glow-cursor-canvas" class="glow-cursor__canvas"></canvas>
+    </div>
+
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-sm focus:bg-primary focus:text-on-primary focus:font-label focus:text-label-sm uppercase">
+        Skip to content
+    </a>
+
+    <div id="top" class="min-h-screen w-full bg-surface text-on-surface flex flex-col">
+
+        <!-- Top Navigation Bar -->
+        <header
+            class="sticky top-0 z-40 w-full bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+            <div
+                class="w-full max-w-[1280px] mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+                <a href="#top" class="flex flex-col group">
+                    <span data-design-text-token="label-sm"
+                        class="font-label text-label-sm text-primary-accent uppercase tracking-widest group-hover:text-on-surface transition-colors duration-state-change">Web
+                        Designer</span>
+                    <span data-design-text-token="label-sm"
+                        class="font-label text-label-sm text-on-surface-muted uppercase tracking-widest">Digital
+                        Creator</span>
+                </a>
+
+                <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+                    <a href="#projects"
+                        class="font-label text-label-sm uppercase tracking-widest text-on-surface-muted hover:text-primary-accent transition-colors duration-state-change">Projects</a>
+                    <a href="#expertise"
+                        class="font-label text-label-sm uppercase tracking-widest text-on-surface-muted hover:text-primary-accent transition-colors duration-state-change">Skills</a>
+                    <a href="#process"
+                        class="font-label text-label-sm uppercase tracking-widest text-on-surface-muted hover:text-primary-accent transition-colors duration-state-change">Process</a>
+                    <a href="#contact"
+                        class="font-label text-label-sm uppercase tracking-widest text-on-surface-muted hover:text-primary-accent transition-colors duration-state-change">Contact</a>
+                </nav>
+
+                <button type="button" data-open-inquiry
+                    class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-low text-on-surface hover:border-primary hover:text-primary-accent transition-colors duration-state-change ease-state-change">
+                    <span class="relative flex h-2 w-2" aria-hidden="true">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-accent opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary-accent"></span>
+                    </span>
+                    <span data-design-text-token="label-sm"
+                        class="font-label text-label-sm uppercase tracking-widest">Available for Freelance</span>
+                    <span class="material-symbols-outlined text-primary-accent text-title-md"
+                        aria-hidden="true">star</span>
+                </button>
+            </div>
+        </header>
+
+        <main id="main-content" class="flex-1 w-full max-w-[1280px] mx-auto px-gutter-md md:px-page-margin flex flex-col">
+
+            <!-- Hero Section -->
+            <section id="hero-section"
+                class="relative pt-gutter-lg pb-section border-b border-outline-variant overflow-hidden bg-editorial-grid">
+                <canvas id="light-droplets-canvas"
+                    class="pointer-events-none absolute inset-0 w-full h-full z-0"
+                    aria-hidden="true"></canvas>
+                <div
+                    class="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-surface/40 to-surface">
+                </div>
+
+                <!-- Oversized Display Backdrop -->
+                <div
+                    class="relative w-full flex justify-center items-start pointer-events-none select-none overflow-hidden mb-gutter-md lg:mb-0">
+                    <span data-design-text-token="display-hero"
+                        class="font-display text-display-hero-mobile sm:text-[96px] md:text-display-hero text-primary uppercase tracking-wider leading-none text-center block opacity-90"
+                        aria-hidden="true">PORTFOLIO</span>
+                </div>
+
+                <!-- Hero 3-Column Content -->
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end lg:-mt-24">
+
+                    <!-- Left Column: Intro & Bio -->
+                    <div class="lg:col-span-4 flex flex-col gap-gutter-md pb-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <span data-design-text-token="script-accent"
+                                class="font-script text-script-accent text-on-surface">Hello, I&#39;m</span>
+                            <h1 data-design-text-token="display-lg"
+                                class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase leading-none">
+                                Arjun<br>Rao
+                            </h1>
+                            <p data-design-text-token="label-lg"
+                                class="font-label text-label-lg text-primary-accent uppercase mt-gutter-xs">
+                                Web Designer &amp;<br>UI/UX Creator
+                            </p>
+                        </div>
+
+                        <p data-design-text-token="body-sm"
+                            class="font-body text-body-sm text-on-surface-muted max-w-prose text-pretty">
+                            I design and build expressive, user-focused web experiences that combine editorial craft
+                            with product strategy. Passionate about clean systems, crisp typography, and details that
+                            make a difference.
+                        </p>
+
+                        <div class="pt-gutter-xs flex flex-wrap items-center gap-gutter-sm">
+                            <!-- COMPONENT: chip-with-icon -->
+                            <button id="worldwide-chip" data-component-id="chip-with-icon" data-component-type="chip"
+                                data-component-variant="with-icon" type="button"
+                                class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-low text-on-surface hover:border-primary transition-colors duration-state-change">
+                                <span class="material-symbols-outlined text-primary-accent text-body-md"
+                                    aria-hidden="true">public</span>
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm uppercase">Available Worldwide</span>
+                            </button>
+
+                            <a href="#projects"
+                                class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-primary/60 bg-primary/15 text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm uppercase">Explore Work</span>
+                                <span class="material-symbols-outlined text-body-md"
+                                    aria-hidden="true">arrow_downward</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Center Column: Portrait -->
+                    <div class="lg:col-span-5 flex justify-center items-end">
+                        <div
+                            class="group relative w-full max-w-sm aspect-[3/4] rounded-md overflow-hidden bg-surface-lowest border border-outline-variant shadow-[0_24px_60px_-20px_rgba(0,135,58,0.28)]">
+                            <img src="images/portrait.jpg"
+                                alt="Studio portrait of Arjun Rao, Web Designer and UI/UX Creator"
+                                class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-surface-enter ease-surface-enter">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-surface-lowest via-surface-lowest/10 to-transparent pointer-events-none">
+                            </div>
+                            <div
+                                class="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-xs rounded-sm bg-surface-lowest/80 backdrop-blur-sm border border-outline-variant">
+                                <span class="font-label text-label-sm uppercase text-on-surface">San Francisco, CA</span>
+                                <span id="local-time"
+                                    class="font-label text-label-sm uppercase text-primary-accent tabular-nums">PST</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Tagline & Stats -->
+                    <div class="lg:col-span-3 flex flex-col gap-gutter-lg pb-gutter-md">
+                        <div class="flex items-start gap-gutter-md">
+                            <div
+                                class="w-9 h-9 rounded-full border border-primary flex items-center justify-center shrink-0 bg-primary/10">
+                                <span class="material-symbols-outlined text-primary-accent text-body-md"
+                                    aria-hidden="true">star</span>
+                            </div>
+                            <p data-design-text-token="body-sm"
+                                class="font-body text-body-sm text-on-surface-muted text-pretty">
+                                Turning bold ideas into powerful digital experiences.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-col divide-y divide-outline-variant border-t border-outline-variant">
+                            <div class="py-gutter-md flex items-center gap-gutter-md">
+                                <span data-design-text-token="headline-lg" data-counter-target="4"
+                                    data-counter-suffix="+"
+                                    class="font-headline text-headline-lg text-primary-accent tabular-nums w-14 shrink-0">4+</span>
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm text-on-surface-muted uppercase">Years<br>Experience</span>
+                            </div>
+                            <div class="py-gutter-md flex items-center gap-gutter-md">
+                                <span data-design-text-token="headline-lg" data-counter-target="38"
+                                    data-counter-suffix="+"
+                                    class="font-headline text-headline-lg text-primary-accent tabular-nums w-14 shrink-0">38+</span>
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm text-on-surface-muted uppercase">Projects<br>Completed</span>
+                            </div>
+                            <div class="py-gutter-md flex items-center gap-gutter-md">
+                                <span data-design-text-token="headline-lg" data-counter-target="24"
+                                    data-counter-suffix="+"
+                                    class="font-headline text-headline-lg text-primary-accent tabular-nums w-14 shrink-0">24+</span>
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm text-on-surface-muted uppercase">Happy<br>Clients</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Selected Projects Section -->
+            <section id="projects" class="py-section border-b border-outline-variant flex flex-col gap-gutter-lg">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                    <div class="flex flex-wrap items-center gap-gutter-md">
+                        <h2 data-design-text-token="headline-lg"
+                            class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">Selected
+                            Projects
+                        </h2>
+                        <div id="active-filter-badge" hidden
+                            class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-primary bg-primary/15 text-on-primary-container">
+                            <span id="active-filter-label" class="font-label text-label-sm uppercase">Skill: All</span>
+                            <button id="clear-filter-btn" type="button" aria-label="Clear skill filter"
+                                class="w-4 h-4 rounded-full flex items-center justify-center hover:bg-primary/40 transition-colors">
+                                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button id="toggle-projects-btn" type="button" aria-expanded="false"
+                        class="inline-flex items-center gap-gutter-sm text-on-surface-muted hover:text-primary-accent transition-colors duration-state-change ease-state-change">
+                        <span id="toggle-projects-label" data-design-text-token="label-sm"
+                            class="font-label text-label-sm uppercase">View All Projects (6)</span>
+                        <span id="toggle-projects-icon" class="material-symbols-outlined text-title-md transition-transform duration-state-change"
+                            aria-hidden="true">arrow_forward</span>
+                    </button>
+                </div>
+
+                <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+                    <!-- Populated from PROJECTS dataset -->
+                </div>
+            </section>
+
+            <!-- Bento Section: Education & Skills | Work Process | Quote -->
+            <section class="grid grid-cols-1 lg:grid-cols-12 border-b border-outline-variant items-stretch">
+
+                <!-- Column 1: Education & Skills -->
+                <div id="expertise" class="lg:col-span-4 py-section lg:pr-gutter-xl flex flex-col gap-gutter-xl">
+                    <h2 data-design-text-token="headline-lg"
+                        class="font-headline text-headline-lg text-on-surface uppercase">Education &amp; Skills</h2>
+
+                    <div class="flex flex-col gap-gutter-md">
+                        <span data-design-text-token="label-sm"
+                            class="font-label text-label-sm text-primary-accent uppercase tracking-widest">Education</span>
+
+                        <div class="flex flex-col gap-gutter-md">
+                            <div
+                                class="flex items-start justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                                        B.Sc. in Visual Communication</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">California College of the
+                                        Arts</p>
+                                </div>
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm text-primary-accent tabular-nums shrink-0">2018 -
+                                    2022</span>
+                            </div>
+
+                            <div class="flex items-start justify-between gap-gutter-md">
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                                        UI/UX Design Certification</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">Google Career Certificates
+                                    </p>
+                                </div>
+                                <span data-design-text-token="label-sm"
+                                    class="font-label text-label-sm text-primary-accent tabular-nums shrink-0">2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-gutter-md">
+                        <div class="flex items-center justify-between gap-gutter-sm">
+                            <span data-design-text-token="label-sm"
+                                class="font-label text-label-sm text-primary-accent uppercase tracking-widest">Skills</span>
+                            <span class="font-body text-body-sm text-on-surface-muted">Click to highlight work</span>
+                        </div>
+                        <div id="skills-list" class="flex flex-wrap gap-gutter-sm">
+                            <!-- Populated from SKILLS dataset -->
+                        </div>
+                        <p id="skill-detail-note" class="font-body text-body-sm text-on-surface-muted min-h-[36px]">
+                            Select any capability to highlight matching case studies above.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Column 2: Work Process -->
+                <div id="process"
+                    class="lg:col-span-5 py-section lg:px-gutter-xl border-t lg:border-t-0 lg:border-l lg:border-r border-outline-variant flex flex-col gap-gutter-lg">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                        <h2 data-design-text-token="headline-lg"
+                            class="font-headline text-headline-lg text-on-surface uppercase">Work Process</h2>
+                        <span class="font-label text-label-sm text-on-surface-muted uppercase">5-Stage Sprint</span>
+                    </div>
+
+                    <ol id="process-list" class="flex flex-col gap-gutter-sm">
+                        <li class="process-step rounded-sm p-gutter-sm -mx-gutter-sm border border-transparent hover:border-outline-variant hover:bg-surface-low/60 transition-colors duration-state-change cursor-pointer"
+                            data-step="01" tabindex="0" role="button" aria-pressed="true">
+                            <div class="flex items-start gap-gutter-md">
+                                <span data-design-text-token="label-lg"
+                                    class="font-label text-label-lg text-primary-accent tabular-nums pt-gutter-sm w-6 shrink-0">01</span>
+                                <div
+                                    class="step-icon w-10 h-10 rounded-full border border-primary bg-primary/15 flex items-center justify-center shrink-0 transition-colors">
+                                    <span class="material-symbols-outlined text-on-surface text-title-md"
+                                        aria-hidden="true">search</span>
+                                </div>
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="label-lg"
+                                        class="font-label text-label-lg text-primary-accent uppercase">Discover</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">Understanding goals,
+                                        audience, and project requirements.</p>
+                                    <p class="step-deliverable font-body text-body-sm text-on-primary-container pt-1">
+                                        Deliverable: Stakeholder audit, user journeys &amp; positioning brief.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="process-step rounded-sm p-gutter-sm -mx-gutter-sm border border-transparent hover:border-outline-variant hover:bg-surface-low/60 transition-colors duration-state-change cursor-pointer"
+                            data-step="02" tabindex="0" role="button" aria-pressed="false">
+                            <div class="flex items-start gap-gutter-md">
+                                <span data-design-text-token="label-lg"
+                                    class="font-label text-label-lg text-primary-accent tabular-nums pt-gutter-sm w-6 shrink-0">02</span>
+                                <div
+                                    class="step-icon w-10 h-10 rounded-full border border-primary flex items-center justify-center shrink-0 transition-colors">
+                                    <span class="material-symbols-outlined text-on-surface text-title-md"
+                                        aria-hidden="true">lightbulb</span>
+                                </div>
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="label-lg"
+                                        class="font-label text-label-lg text-primary-accent uppercase">Ideate</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">Planning architecture,
+                                        wireframing, and shaping the concept.</p>
+                                    <p class="step-deliverable font-body text-body-sm text-on-primary-container pt-1"
+                                        hidden>
+                                        Deliverable: Information architecture, low-fi flows &amp; art direction boards.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="process-step rounded-sm p-gutter-sm -mx-gutter-sm border border-transparent hover:border-outline-variant hover:bg-surface-low/60 transition-colors duration-state-change cursor-pointer"
+                            data-step="03" tabindex="0" role="button" aria-pressed="false">
+                            <div class="flex items-start gap-gutter-md">
+                                <span data-design-text-token="label-lg"
+                                    class="font-label text-label-lg text-primary-accent tabular-nums pt-gutter-sm w-6 shrink-0">03</span>
+                                <div
+                                    class="step-icon w-10 h-10 rounded-full border border-primary flex items-center justify-center shrink-0 transition-colors">
+                                    <span class="material-symbols-outlined text-on-surface text-title-md"
+                                        aria-hidden="true">edit</span>
+                                </div>
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="label-lg"
+                                        class="font-label text-label-lg text-primary-accent uppercase">Design</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">Crafting editorial visual
+                                        systems with focus on clarity.</p>
+                                    <p class="step-deliverable font-body text-body-sm text-on-primary-container pt-1"
+                                        hidden>
+                                        Deliverable: Responsive Figma UI kit, design tokens &amp; motion prototypes.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="process-step rounded-sm p-gutter-sm -mx-gutter-sm border border-transparent hover:border-outline-variant hover:bg-surface-low/60 transition-colors duration-state-change cursor-pointer"
+                            data-step="04" tabindex="0" role="button" aria-pressed="false">
+                            <div class="flex items-start gap-gutter-md">
+                                <span data-design-text-token="label-lg"
+                                    class="font-label text-label-lg text-primary-accent tabular-nums pt-gutter-sm w-6 shrink-0">04</span>
+                                <div
+                                    class="step-icon w-10 h-10 rounded-full border border-primary flex items-center justify-center shrink-0 transition-colors">
+                                    <span class="material-symbols-outlined text-on-surface text-title-md"
+                                        aria-hidden="true">code</span>
+                                </div>
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="label-lg"
+                                        class="font-label text-label-lg text-primary-accent uppercase">Develop</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">Building fast, responsive,
+                                        high-performing interfaces.</p>
+                                    <p class="step-deliverable font-body text-body-sm text-on-primary-container pt-1"
+                                        hidden>
+                                        Deliverable: Semantic front-end build, GSAP motion &amp; CMS integration.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="process-step rounded-sm p-gutter-sm -mx-gutter-sm border border-transparent hover:border-outline-variant hover:bg-surface-low/60 transition-colors duration-state-change cursor-pointer"
+                            data-step="05" tabindex="0" role="button" aria-pressed="false">
+                            <div class="flex items-start gap-gutter-md">
+                                <span data-design-text-token="label-lg"
+                                    class="font-label text-label-lg text-primary-accent tabular-nums pt-gutter-sm w-6 shrink-0">05</span>
+                                <div
+                                    class="step-icon w-10 h-10 rounded-full border border-primary flex items-center justify-center shrink-0 transition-colors">
+                                    <span class="material-symbols-outlined text-on-surface text-title-md"
+                                        aria-hidden="true">send</span>
+                                </div>
+                                <div class="flex flex-col gap-gutter-xs">
+                                    <h3 data-design-text-token="label-lg"
+                                        class="font-label text-label-lg text-primary-accent uppercase">Deliver</h3>
+                                    <p data-design-text-token="body-sm"
+                                        class="font-body text-body-sm text-on-surface-muted">Testing, refining, and
+                                        launching with precision.</p>
+                                    <p class="step-deliverable font-body text-body-sm text-on-primary-container pt-1"
+                                        hidden>
+                                        Deliverable: Accessibility QA, Core Web Vitals tuning &amp; handoff docs.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- Column 3: Editorial Quote Card -->
+                <div class="lg:col-span-3 py-section lg:pl-gutter-xl flex">
+                    <article data-component-id="card-elevated" data-component-type="card"
+                        data-component-variant="elevated"
+                        class="w-full rounded bg-gradient-to-br from-primary-container via-surface-lowest to-surface-lowest border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xl">
+                        <div class="flex flex-col gap-gutter-md">
+                            <span class="material-symbols-outlined text-primary-accent text-display-md-mobile"
+                                aria-hidden="true">format_quote</span>
+                            <blockquote data-design-text-token="title-md"
+                                class="font-title text-title-md text-on-surface text-pretty">
+                                Good design is not just how it looks, but how it works.
+                            </blockquote>
+                            <span data-design-text-token="script-accent"
+                                class="font-script text-script-accent text-on-surface pt-gutter-sm">Arjun</span>
+                        </div>
+
+                        <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-sm">
+                            <p data-design-text-token="label-sm"
+                                class="font-label text-label-sm text-on-surface-muted uppercase">
+                                Let&#39;s create something great together.
+                            </p>
+                            <button type="button" data-open-inquiry
+                                class="inline-flex items-center gap-gutter-xs text-primary-accent hover:text-on-surface transition-colors w-fit">
+                                <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+                                <span class="font-label text-label-sm uppercase tracking-wider">Start a Project</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer / Let's Work Together -->
+        <footer id="contact" class="w-full max-w-[1280px] mx-auto px-gutter-md md:px-page-margin py-section">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+                <!-- Left: CTA -->
+                <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+                    <div class="flex items-center gap-gutter-sm">
+                        <h2 data-design-text-token="display-md"
+                            class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase leading-none text-balance">
+                            Let&#39;s Work<br>Together
+                        </h2>
+                        <span class="material-symbols-outlined text-primary-accent text-title-md mt-gutter-xs"
+                            aria-hidden="true">star</span>
+                    </div>
+
+                    <p data-design-text-token="body-sm"
+                        class="font-body text-body-sm text-on-surface-muted max-w-prose text-pretty">
+                        I&#39;m currently open for new projects and collaborations. Let&#39;s create something memorable
+                        that drives real results.
+                    </p>
+
+                    <div class="pt-gutter-sm">
+                        <!-- COMPONENT: button-with-icon -->
+                        <button data-component-id="button-with-icon" data-component-type="button"
+                            data-component-variant="with-icon" type="button" id="open-inquiry-btn" data-open-inquiry
+                            class="inline-flex items-center gap-gutter-md group text-left">
+                            <span
+                                class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-primary-accent group-hover:bg-primary group-hover:text-on-primary transition-colors duration-state-change">
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </span>
+                            <span data-design-text-token="label-lg"
+                                class="font-label text-label-lg text-primary-accent uppercase group-hover:text-on-surface transition-colors duration-state-change">Start
+                                a Project Inquiry</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Center: Contact Details -->
+                <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                        <a href="mailto:hello@arjunrao.studio" class="flex items-center gap-gutter-md group">
+                            <span
+                                class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-colors duration-state-change shrink-0">
+                                <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+                            </span>
+                            <span data-design-text-token="body-sm"
+                                class="font-body text-body-sm text-on-surface-muted group-hover:text-on-surface transition-colors duration-state-change">hello@arjunrao.studio</span>
+                        </a>
+                        <button type="button" data-copy="hello@arjunrao.studio" aria-label="Copy email address"
+                            class="p-gutter-xs rounded-sm border border-outline-variant text-on-surface-muted hover:border-primary hover:text-primary-accent transition-colors">
+                            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                        </button>
+                    </div>
+
+                    <a href="#top" class="flex items-center gap-gutter-md group">
+                        <span
+                            class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-colors duration-state-change shrink-0">
+                            <span class="material-symbols-outlined text-body-md" aria-hidden="true">language</span>
+                        </span>
+                        <span data-design-text-token="body-sm"
+                            class="font-body text-body-sm text-on-surface-muted group-hover:text-on-surface transition-colors duration-state-change">www.arjunrao.studio</span>
+                    </a>
+
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                        <a href="tel:+14158903412" class="flex items-center gap-gutter-md group">
+                            <span
+                                class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-colors duration-state-change shrink-0">
+                                <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+                            </span>
+                            <span data-design-text-token="body-sm"
+                                class="font-body text-body-sm text-on-surface-muted group-hover:text-on-surface tabular-nums transition-colors duration-state-change">+1
+                                (415) 890-3412</span>
+                        </a>
+                        <button type="button" data-copy="+1 (415) 890-3412" aria-label="Copy phone number"
+                            class="p-gutter-xs rounded-sm border border-outline-variant text-on-surface-muted hover:border-primary hover:text-primary-accent transition-colors">
+                            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                        </button>
+                    </div>
+
+                    <div class="flex items-center gap-gutter-md">
+                        <span
+                            class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-on-surface shrink-0">
+                            <span class="material-symbols-outlined text-body-md" aria-hidden="true">location_on</span>
+                        </span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">San
+                            Francisco, USA</span>
+                    </div>
+                </div>
+
+                <!-- Right: Laptop Showcase -->
+                <div class="lg:col-span-4">
+                    <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-lowest">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHm9YxLgHgyaxcMYTQkb0PU4Du8vgn6VynCtth6ryVxv8T-YEzWY2WNd1W3cd6UJLcUXofw8TNlxIxxcsgbidFNvWkip35t3UiVp1M40xr4O01Q40FzpIXMN44hRDCBFWu67IxoNTunF-8dbryOO04pYEF40j4uCz7Z2N9g8GF_viTQeqF7y_dw7KoDQ8bReHEqoB61gHRlWwc6CyiPo1KAUGC-Lo8lGgFaCfqWnRkjeSh"
+                            alt="Laptop displaying dark editorial portfolio design"
+                            class="w-full h-56 object-cover block"
+                            onerror="this.style.display='none'; this.nextElementSibling.hidden=false;">
+                        <div hidden
+                            class="w-full h-56 bg-gradient-to-br from-surface-container via-surface-lowest to-primary-container/30 flex items-center justify-center p-gutter-lg">
+                            <div class="text-center">
+                                <span class="font-display text-headline-lg uppercase text-primary-accent">ARJUN RAO</span>
+                                <p class="font-label text-label-sm uppercase text-on-surface-muted mt-1">Editorial Web
+                                    Studio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div
+                class="mt-section pt-gutter-lg border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-md text-on-surface-muted">
+                <p class="font-body text-body-sm">&copy; 2026 Arjun Rao Studio. Crafted with precision.</p>
+                <a href="#top"
+                    class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase hover:text-primary-accent transition-colors">
+                    <span>Back to top</span>
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+                </a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Interactive Project Case-Study Modal -->
+    <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" data-state="closed"
+        class="modal-backdrop fixed inset-0 z-50 bg-surface-lowest/90 backdrop-blur-sm flex items-center justify-center p-gutter-md"
+        hidden>
+        <div
+            class="modal-panel w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-md border border-outline-variant bg-surface-low p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
+            <div class="flex items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+                <span id="modal-category" data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-primary-accent uppercase">Project</span>
+                <div class="flex items-center gap-gutter-xs">
+                    <button id="prev-project-btn" type="button" aria-label="Previous project"
+                        class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-muted hover:border-primary hover:text-on-surface transition-colors">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button id="next-project-btn" type="button" aria-label="Next project"
+                        class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-muted hover:border-primary hover:text-on-surface transition-colors">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <button data-close-modal="project-modal" type="button" aria-label="Close project details"
+                        class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-muted hover:border-primary hover:text-on-surface transition-colors ml-gutter-xs">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="modal-media"
+                class="aspect-video w-full rounded bg-surface-container border border-outline-variant overflow-hidden">
+            </div>
+
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+                <h3 id="modal-title" data-design-text-token="headline-lg"
+                    class="font-headline text-headline-lg text-on-surface uppercase">Project Title</h3>
+                <span id="modal-meta" class="font-label text-label-sm uppercase text-on-surface-muted">2025 • Client</span>
+            </div>
+
+            <p id="modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+                Project overview.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <div>
+                    <span class="font-label text-label-sm uppercase text-primary-accent block mb-gutter-xs">Impact</span>
+                    <p id="modal-impact" class="font-body text-body-sm text-on-surface"></p>
+                </div>
+                <div>
+                    <span
+                        class="font-label text-label-sm uppercase text-primary-accent block mb-gutter-xs">Capabilities</span>
+                    <div id="modal-tags" class="flex flex-wrap gap-gutter-xs"></div>
+                </div>
+            </div>
+
+            <div class="pt-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+                <span class="font-body text-body-sm text-on-surface-muted">Need a similar build for your brand?</span>
+                <button id="modal-inquire-btn" type="button"
+                    class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary hover:bg-primary-accent hover:text-surface-lowest transition-colors font-label text-label-sm uppercase">
+                    <span>Inquire About Similar</span>
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Freelance Inquiry Modal -->
+    <div id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-title" data-state="closed"
+        class="modal-backdrop fixed inset-0 z-50 bg-surface-lowest/90 backdrop-blur-sm flex items-center justify-center p-gutter-md"
+        hidden>
+        <div
+            class="modal-panel w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-md border border-outline-variant bg-surface-low p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
+            <div class="flex items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+                <span class="font-label text-label-sm text-primary-accent uppercase tracking-widest">Freelance
+                    Inquiry</span>
+                <button data-close-modal="inquiry-modal" type="button" aria-label="Close inquiry form"
+                    class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-muted hover:border-primary hover:text-on-surface transition-colors">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+                </button>
+            </div>
+
+            <div id="inquiry-form-view" class="flex flex-col gap-gutter-md">
+                <div>
+                    <h3 id="inquiry-title" class="font-headline text-headline-lg text-on-surface uppercase">Start a
+                        Project</h3>
+                    <p class="font-body text-body-sm text-on-surface-muted mt-1">Share your goals and timeline. I
+                        typically reply within 24 hours.</p>
+                </div>
+
+                <form id="inquiry-form" novalidate class="flex flex-col gap-gutter-md">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                        <label class="flex flex-col gap-gutter-xs">
+                            <span class="font-label text-label-sm uppercase text-on-surface-muted">Your Name *</span>
+                            <input id="inq-name" name="name" type="text" required placeholder="Elena Vance"
+                                class="rounded-sm border border-outline-variant bg-surface-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-muted/50 focus:border-primary focus:ring-0">
+                        </label>
+                        <label class="flex flex-col gap-gutter-xs">
+                            <span class="font-label text-label-sm uppercase text-on-surface-muted">Email *</span>
+                            <input id="inq-email" name="email" type="email" required placeholder="elena@studio.co"
+                                class="rounded-sm border border-outline-variant bg-surface-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-muted/50 focus:border-primary focus:ring-0">
+                        </label>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                        <label class="flex flex-col gap-gutter-xs">
+                            <span class="font-label text-label-sm uppercase text-on-surface-muted">Project Type</span>
+                            <select id="inq-type" name="type"
+                                class="rounded-sm border border-outline-variant bg-surface-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-0">
+                                <option value="Web Design & Build">Web Design &amp; Build</option>
+                                <option value="E-Commerce Experience">E-Commerce Experience</option>
+                                <option value="Design System">Design System</option>
+                                <option value="Product UI/UX">Product UI/UX</option>
+                            </select>
+                        </label>
+                        <label class="flex flex-col gap-gutter-xs">
+                            <span class="font-label text-label-sm uppercase text-on-surface-muted">Budget Range</span>
+                            <select id="inq-budget" name="budget"
+                                class="rounded-sm border border-outline-variant bg-surface-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-0">
+                                <option value="$3k – $5k">$3k – $5k</option>
+                                <option value="$5k – $10k" selected>$5k – $10k</option>
+                                <option value="$10k+">$10k+</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <label class="flex flex-col gap-gutter-xs">
+                        <span class="font-label text-label-sm uppercase text-on-surface-muted">Project Brief *</span>
+                        <textarea id="inq-message" name="message" rows="3" required
+                            placeholder="Tell me about the product, timeline, and key outcomes..."
+                            class="rounded-sm border border-outline-variant bg-surface-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-muted/50 focus:border-primary focus:ring-0"></textarea>
+                    </label>
+
+                    <p id="inq-error" class="font-body text-body-sm text-error" hidden></p>
+
+                    <div class="flex items-center justify-end gap-gutter-md pt-gutter-xs">
+                        <button type="button" data-close-modal="inquiry-modal"
+                            class="px-gutter-md py-gutter-sm rounded-full border border-outline-variant font-label text-label-sm uppercase text-on-surface-muted hover:text-on-surface transition-colors">
+                            Cancel
+                        </button>
+                        <button type="submit"
+                            class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:bg-primary-accent hover:text-surface-lowest transition-colors font-label text-label-sm uppercase">
+                            <span>Send Inquiry</span>
+                            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">send</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="inquiry-success-view" class="flex flex-col items-start gap-gutter-md py-gutter-md" hidden>
+                <div class="w-12 h-12 rounded-full bg-primary/20 border border-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-primary-accent text-headline-md"
+                        aria-hidden="true">check_circle</span>
+                </div>
+                <h3 class="font-headline text-headline-lg text-on-surface uppercase">Inquiry Received</h3>
+                <p id="inquiry-summary" class="font-body text-body-md text-on-surface-muted"></p>
+                <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
+                    <button id="inquiry-reset-btn" type="button"
+                        class="px-gutter-md py-gutter-sm rounded-full border border-outline-variant font-label text-label-sm uppercase text-on-surface hover:border-primary transition-colors">
+                        Send Another
+                    </button>
+                    <button type="button" data-close-modal="inquiry-modal"
+                        class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm uppercase hover:bg-primary-accent hover:text-surface-lowest transition-colors">
+                        Done
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Accessible Toast Region -->
+    <div id="toast" role="status" aria-live="polite"
+        class="fixed bottom-gutter-lg right-gutter-lg z-50 px-gutter-md py-gutter-sm rounded-sm border border-primary bg-surface-low text-on-surface shadow-xl flex items-center gap-gutter-sm transition-all duration-surface-enter"
+        hidden>
+        <span class="material-symbols-outlined text-primary-accent text-title-md" aria-hidden="true">check</span>
+        <span id="toast-message" class="font-label text-label-sm uppercase tracking-wider"></span>
+    </div>
+
+    <script>
+        (function () {
+            const PROJECTS = [
+                {
+                    id: 'kronos',
+                    num: '01',
+                    title: 'Kronos Cycles',
+                    subtitle: 'E-Commerce Website',
+                    category: '01 — E-Commerce Website',
+                    year: '2025',
+                    client: 'Kronos Carbon Lab',
+                    impact: '+42% checkout conversion & 1.1s LCP page speed',
+                    featured: true,
+                    image: 'https://lh3.googleusercontent.com/aida/ALJJyrDUD2hssVCsPUfnJiZfyMoVw2KgIppg-FLLPiHCtg73sLM2br9H86HaBHZRqSmC2-i1aC8oDGm5diJcLo01udE62lCxAfPLcllWo_QGzwWqhEkctrLUvVhjDPEkbVF7jpZJcRivJkgagvmaDy8NV_f1hMHHTx3bpvltt_cSdOtO_04KMyC-puHXfJUkuTuPbURUUWeVWB0HgFzcYXacuGUm1ClaQEygEP7RZrXmHxkeDB01inXsNzbwug',
+                    alt: 'Kronos Cycles e-commerce website showcase',
+                    desc: 'Flagship direct-to-consumer storefront for a carbon road cycling brand, featuring interactive frame geometry specs and high-contrast editorial lookbooks.',
+                    skills: ['Web Design', 'UI/UX Design', 'Figma', 'GSAP Motion'],
+                    accent: '#43C265'
+                },
+                {
+                    id: 'atelier',
+                    num: '02',
+                    title: 'Atelier Nord',
+                    subtitle: 'Furniture Website',
+                    category: '02 — Furniture Website',
+                    year: '2025',
+                    client: 'Atelier Nord Copenhagen',
+                    impact: '3.2x average session time with bespoke configurator',
+                    featured: true,
+                    image: 'https://lh3.googleusercontent.com/aida/ALJJyrB7fkq5BMfa62F4n9P37uVTW0wgiMNqpL11sFVbfqRyyfLmlxZIsnx_IY9OHVfwa2chwJubOavh7MN4sWY6I65naq4KbHT95BQJl1ir9Zd2b5Jm2Na9s48HCH6SHOzMdBJd_nM3AU71AygHu4yAq6ca4KVb_piPucD5fazH1h_pzMY-ti1uTK_0Jp-2EtzfyBYexcrC1Gp9ie27Dwdny7cKTqD5OTfH8zevhMx-105xdygALdNQCdjg7w',
+                    alt: 'Atelier Nord furniture website showcase',
+                    desc: 'Minimalist architectural catalog and bespoke configurator for handcrafted Nordic leather and travertine furniture.',
+                    skills: ['UI/UX Design', 'Framer', 'Design Systems', 'HTML / CSS'],
+                    accent: '#00873A'
+                },
+                {
+                    id: 'noir',
+                    num: '03',
+                    title: 'Noir Magazine',
+                    subtitle: 'Fashion Editorial',
+                    category: '03 — Fashion Editorial',
+                    year: '2024',
+                    client: 'Noir Press Paris',
+                    impact: 'Awwwards Nominee • 180k monthly readers at launch',
+                    featured: true,
+                    image: 'https://lh3.googleusercontent.com/aida/ALJJyrCv1YaHtqbFcu3C1BslpI_L17jiXhvQH5ahab3VnGLyW2XwTjROVo0iDJgNKYAuxcwmT8hlS1fVZfgSWoBeFn7OKEuD0p0mTapuMBhY9YSpqMibcHAA0c53dbmvVP6PcZvoZUcaXq9GfmHW-i8azPBDwJ39ZNVUmIId44GZOe8UPU3r8tjyV1G4fcC3TO7GimB-nHGIh9FUhktTrbgxbHo802xqD9bniw96Ir4JLXqUlQoT9JOJ',
+                    alt: 'Noir Magazine fashion editorial website showcase',
+                    desc: 'Digital publication platform pairing kinetic typography with immersive full-bleed runway photography.',
+                    skills: ['Web Design', 'Webflow', 'JavaScript', 'GSAP Motion'],
+                    accent: '#C5FFC8'
+                },
+                {
+                    id: 'vespera',
+                    num: '04',
+                    title: 'Vespera Audio',
+                    subtitle: 'Hardware Launch',
+                    category: '04 — Hardware Launch',
+                    year: '2024',
+                    client: 'Vespera Acoustics',
+                    impact: '12,000+ pre-orders in the opening 72 hours',
+                    featured: false,
+                    image: null,
+                    alt: 'Vespera Audio dark acoustic studio product showcase',
+                    desc: 'Interactive product launch experience for a spatial studio monitor, complete with real-time acoustic dispersion visualizations.',
+                    skills: ['Web Design', 'JavaScript', 'GSAP Motion', 'HTML / CSS'],
+                    accent: '#43C265'
+                },
+                {
+                    id: 'solis',
+                    num: '05',
+                    title: 'Solis Architecture',
+                    subtitle: 'Studio Portfolio',
+                    category: '05 — Studio Portfolio',
+                    year: '2024',
+                    client: 'Solis & Partners',
+                    impact: 'Unified 4 regional portfolios into one modular CMS',
+                    featured: false,
+                    image: null,
+                    alt: 'Solis Architecture grid-based editorial portfolio',
+                    desc: 'Brutalist grid-driven portfolio and monograph archive for a sustainable timber architecture practice.',
+                    skills: ['Webflow', 'Design Systems', 'Figma', 'HTML / CSS'],
+                    accent: '#00873A'
+                },
+                {
+                    id: 'kinetix',
+                    num: '06',
+                    title: 'Kinetix Labs',
+                    subtitle: 'SaaS Design System',
+                    category: '06 — SaaS Design System',
+                    year: '2025',
+                    client: 'Kinetix AI',
+                    impact: '64 accessible tokens & components shipped across 4 squads',
+                    featured: false,
+                    image: null,
+                    alt: 'Kinetix Labs dark telemetry interface and design system',
+                    desc: 'End-to-end token architecture, dark-mode component library, and marketing site for a developer observability platform.',
+                    skills: ['UI/UX Design', 'Design Systems', 'Figma', 'Framer'],
+                    accent: '#C5FFC8'
+                }
+            ];
+
+            const SKILLS = [
+                { name: 'Web Design', note: 'Editorial layouts, responsive grids, and brand-first visual storytelling.' },
+                { name: 'UI/UX Design', note: 'User flows, high-converting checkout architecture, and usability testing.' },
+                { name: 'Figma', note: 'Variable-driven component libraries, auto-layout specs, and prototypes.' },
+                { name: 'Framer', note: 'Rapid interactive marketing launches with physics-based micro-interactions.' },
+                { name: 'Webflow', note: 'Scalable Client-First CMS builds with clean semantic markup.' },
+                { name: 'HTML / CSS', note: 'Modern CSS Grid, container queries, and accessible semantic DOM.' },
+                { name: 'JavaScript', note: 'Lightweight vanilla state management, custom filtering, and API integration.' },
+                { name: 'GSAP Motion', note: 'Choreographed scroll storytelling running at a locked 60fps.' },
+                { name: 'Design Systems', note: 'Multi-brand token pipelines bridging Figma and production front-end.' }
+            ];
+
+            const projectsGrid = document.getElementById('projects-grid');
+            const skillsList = document.getElementById('skills-list');
+            const skillNote = document.getElementById('skill-detail-note');
+            const toggleProjectsBtn = document.getElementById('toggle-projects-btn');
+            const toggleProjectsLabel = document.getElementById('toggle-projects-label');
+            const toggleProjectsIcon = document.getElementById('toggle-projects-icon');
+            const activeFilterBadge = document.getElementById('active-filter-badge');
+            const activeFilterLabel = document.getElementById('active-filter-label');
+            const clearFilterBtn = document.getElementById('clear-filter-btn');
+
+            let showAllProjects = false;
+            let activeSkill = null;
+            let activeProjectIndex = 0;
+            let lastFocusedEl = null;
+            let toastTimer = null;
+
+            function showToast(message) {
+                const toast = document.getElementById('toast');
+                const toastMsg = document.getElementById('toast-message');
+                if (!toast || !toastMsg) return;
+                toastMsg.textContent = message;
+                toast.hidden = false;
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () {
+                    toast.hidden = true;
+                }, 2600);
+            }
+
+            function renderPreviewArtwork(project) {
+                const fallback =
+                    '<div class="w-full h-full bg-gradient-to-br from-surface-container via-surface-lowest to-primary-container/40 p-gutter-md flex flex-col justify-between relative group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">' +
+                        '<div class="flex items-center justify-between text-[10px] font-label uppercase tracking-widest text-on-surface-muted">' +
+                            '<span>' + project.year + '</span>' +
+                            '<span style="color:' + project.accent + '">● LIVE SYSTEM</span>' +
+                        '</div>' +
+                        '<div class="border border-outline-variant/80 rounded-sm bg-surface/70 p-gutter-md flex flex-col gap-1">' +
+                            '<span class="font-display text-headline-md uppercase tracking-wide text-on-surface">' + project.title + '</span>' +
+                            '<span class="font-label text-label-sm uppercase text-primary-accent">' + project.subtitle + '</span>' +
+                        '</div>' +
+                    '</div>';
+                if (project.image) {
+                    return '<img src="' + project.image + '" alt="' + project.alt + '" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" loading="lazy" onerror="this.style.display=\'none\'; this.nextElementSibling.hidden=false;">' +
+                        '<div hidden class="w-full h-full">' + fallback + '</div>';
+                }
+                return fallback;
+            }
+
+            function getVisibleProjects() {
+                if (activeSkill) {
+                    return PROJECTS.filter(function (p) {
+                        return p.skills.indexOf(activeSkill) !== -1;
+                    });
+                }
+                return showAllProjects ? PROJECTS : PROJECTS.filter(function (p) { return p.featured; });
+            }
+
+            function renderProjects() {
+                const list = getVisibleProjects();
+                projectsGrid.innerHTML = list.map(function (project) {
+                    return (
+                        '<a href="#project-' + project.id + '" data-project-trigger="' + project.id + '" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" ' +
+                        'class="group h-full flex flex-col rounded bg-surface-lowest border border-outline-variant overflow-hidden hover:border-primary transition-colors duration-state-change ease-state-change">' +
+                            '<div class="aspect-video w-full bg-surface-container overflow-hidden">' +
+                                renderPreviewArtwork(project) +
+                            '</div>' +
+                            '<header class="p-gutter-md flex items-center justify-between gap-gutter-md mt-auto">' +
+                                '<div class="flex items-center gap-gutter-sm">' +
+                                    '<span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary-accent tabular-nums">' + project.num + '</span>' +
+                                    '<div class="flex flex-col">' +
+                                        '<h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">' + project.title + '</h3>' +
+                                        '<p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted uppercase">' + project.subtitle + '</p>' +
+                                    '</div>' +
+                                '</div>' +
+                                '<span class="material-symbols-outlined text-on-surface-muted group-hover:text-primary-accent group-hover:translate-x-0.5 transition-all duration-state-change" aria-hidden="true">arrow_forward</span>' +
+                            '</header>' +
+                        '</a>'
+                    );
+                }).join('');
+
+                if (activeSkill) {
+                    activeFilterBadge.hidden = false;
+                    activeFilterLabel.textContent = activeSkill + ' (' + list.length + ')';
+                    toggleProjectsBtn.hidden = true;
+                } else {
+                    activeFilterBadge.hidden = true;
+                    toggleProjectsBtn.hidden = false;
+                    toggleProjectsBtn.setAttribute('aria-expanded', String(showAllProjects));
+                    toggleProjectsLabel.textContent = showAllProjects ? 'Show Featured (3)' : 'View All Projects (' + PROJECTS.length + ')';
+                    toggleProjectsIcon.textContent = showAllProjects ? 'arrow_upward' : 'arrow_forward';
+                }
+            }
+
+            function renderSkills() {
+                skillsList.innerHTML = SKILLS.map(function (skill) {
+                    const isActive = activeSkill === skill.name;
+                    const cls = isActive
+                        ? 'border-primary bg-primary/20 text-on-primary-container'
+                        : 'border-outline-variant bg-surface-low text-on-surface hover:border-primary';
+                    return (
+                        '<button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" ' +
+                        'type="button" data-skill="' + skill.name + '" aria-pressed="' + isActive + '" ' +
+                        'class="inline-flex items-center px-gutter-md py-gutter-xs rounded-sm border transition-colors duration-state-change ' + cls + '">' +
+                            '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">' + skill.name + '</span>' +
+                        '</button>'
+                    );
+                }).join('');
+            }
+
+            function setSkillFilter(skillName, shouldScroll) {
+                activeSkill = activeSkill === skillName ? null : skillName;
+                const skillObj = SKILLS.find(function (s) { return s.name === activeSkill; });
+                if (skillObj) {
+                    const count = PROJECTS.filter(function (p) { return p.skills.indexOf(activeSkill) !== -1; }).length;
+                    skillNote.textContent = skillObj.note + ' (' + count + ' matching case ' + (count === 1 ? 'study' : 'studies') + ')';
+                    if (shouldScroll) {
+                        document.getElementById('projects').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                } else {
+                    skillNote.textContent = 'Select any capability to highlight matching case studies above.';
+                }
+                renderSkills();
+                renderProjects();
+            }
+
+            // Shared Modal Controller
+            function openModal(modalId) {
+                const modal = document.getElementById(modalId);
+                if (!modal) return;
+                lastFocusedEl = document.activeElement;
+                modal.hidden = false;
+                modal.setAttribute('data-state', 'closed');
+                requestAnimationFrame(function () {
+                    modal.setAttribute('data-state', 'open');
+                });
+                document.body.style.overflow = 'hidden';
+                const focusTarget = modal.querySelector('button, input, textarea, select');
+                if (focusTarget) focusTarget.focus();
+            }
+
+            function closeModal(modalId) {
+                const modal = document.getElementById(modalId);
+                if (!modal || modal.hidden) return;
+                modal.setAttribute('data-state', 'closed');
+                setTimeout(function () {
+                    modal.hidden = true;
+                    if (!document.querySelector('.modal-backdrop:not([hidden])')) {
+                        document.body.style.overflow = '';
+                    }
+                    if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+                        lastFocusedEl.focus();
+                    }
+                }, 180);
+            }
+
+            function populateProjectModal(index) {
+                const normalized = (index + PROJECTS.length) % PROJECTS.length;
+                activeProjectIndex = normalized;
+                const project = PROJECTS[normalized];
+                document.getElementById('modal-category').textContent = project.category;
+                document.getElementById('modal-title').textContent = project.title;
+                document.getElementById('modal-meta').textContent = project.year + ' • ' + project.client;
+                document.getElementById('modal-desc').textContent = project.desc;
+                document.getElementById('modal-impact').textContent = project.impact;
+                document.getElementById('modal-media').innerHTML = renderPreviewArtwork(project);
+                document.getElementById('modal-tags').innerHTML = project.skills.map(function (tag) {
+                    return '<span class="px-gutter-sm py-0.5 rounded-sm border border-outline-variant bg-surface-lowest font-label text-label-sm uppercase text-on-surface-muted">' + tag + '</span>';
+                }).join('');
+            }
+
+            // Delegated Project Click
+            projectsGrid.addEventListener('click', function (e) {
+                const trigger = e.target.closest('[data-project-trigger]');
+                if (!trigger) return;
+                e.preventDefault();
+                const id = trigger.getAttribute('data-project-trigger');
+                const idx = PROJECTS.findIndex(function (p) { return p.id === id; });
+                if (idx === -1) return;
+                populateProjectModal(idx);
+                openModal('project-modal');
+            });
+
+            // Delegated Skill Click
+            skillsList.addEventListener('click', function (e) {
+                const btn = e.target.closest('[data-skill]');
+                if (!btn) return;
+                setSkillFilter(btn.getAttribute('data-skill'), true);
+            });
+
+            if (clearFilterBtn) {
+                clearFilterBtn.addEventListener('click', function () {
+                    setSkillFilter(activeSkill, false);
+                });
+            }
+
+            if (toggleProjectsBtn) {
+                toggleProjectsBtn.addEventListener('click', function () {
+                    showAllProjects = !showAllProjects;
+                    renderProjects();
+                });
+            }
+
+            // Modal prev/next & cross-modal inquiry transition
+            document.getElementById('prev-project-btn').addEventListener('click', function () {
+                populateProjectModal(activeProjectIndex - 1);
+            });
+            document.getElementById('next-project-btn').addEventListener('click', function () {
+                populateProjectModal(activeProjectIndex + 1);
+            });
+            document.getElementById('modal-inquire-btn').addEventListener('click', function () {
+                const currentProject = PROJECTS[activeProjectIndex];
+                closeModal('project-modal');
+                setTimeout(function () {
+                    const msgBox = document.getElementById('inq-message');
+                    if (msgBox && !msgBox.value.trim()) {
+                        msgBox.value = 'Interested in a project similar to ' + currentProject.title + ' (' + currentProject.subtitle + ').';
+                    }
+                    openModal('inquiry-modal');
+                }, 200);
+            });
+
+            // Open Inquiry Triggers
+            document.querySelectorAll('[data-open-inquiry]').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    openModal('inquiry-modal');
+                });
+            });
+
+            // Close Modal Triggers & Backdrop clicks
+            document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    closeModal(btn.getAttribute('data-close-modal'));
+                });
+            });
+
+            document.querySelectorAll('.modal-backdrop').forEach(function (backdrop) {
+                backdrop.addEventListener('click', function (e) {
+                    if (e.target === backdrop) closeModal(backdrop.id);
+                });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const openProject = !document.getElementById('project-modal').hidden;
+                const openInquiry = !document.getElementById('inquiry-modal').hidden;
+                if (e.key === 'Escape') {
+                    if (openProject) closeModal('project-modal');
+                    if (openInquiry) closeModal('inquiry-modal');
+                } else if (openProject && e.key === 'ArrowLeft') {
+                    populateProjectModal(activeProjectIndex - 1);
+                } else if (openProject && e.key === 'ArrowRight') {
+                    populateProjectModal(activeProjectIndex + 1);
+                }
+            });
+
+            // Interactive Work Process Steps
+            const processSteps = document.querySelectorAll('.process-step');
+            function activateStep(targetStep) {
+                processSteps.forEach(function (step) {
+                    const isMatch = step === targetStep;
+                    step.setAttribute('aria-pressed', String(isMatch));
+                    const icon = step.querySelector('.step-icon');
+                    const deliverable = step.querySelector('.step-deliverable');
+                    if (icon) icon.classList.toggle('bg-primary/15', isMatch);
+                    if (deliverable) deliverable.hidden = !isMatch;
+                });
+            }
+            processSteps.forEach(function (step) {
+                step.addEventListener('click', function () { activateStep(step); });
+                step.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        activateStep(step);
+                    }
+                });
+            });
+
+            // Worldwide chip quick feedback
+            const worldwideChip = document.getElementById('worldwide-chip');
+            if (worldwideChip) {
+                worldwideChip.addEventListener('click', function () {
+                    showToast('Remote-friendly • Overlapping US, EU & APAC hours');
+                });
+            }
+
+            // Copy to clipboard buttons
+            document.querySelectorAll('[data-copy]').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const value = btn.getAttribute('data-copy');
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(value).then(function () {
+                            showToast('Copied: ' + value);
+                        }).catch(function () {
+                            showToast(value);
+                        });
+                    } else {
+                        showToast(value);
+                    }
+                });
+            });
+
+            // Inquiry Form Submission
+            const inquiryForm = document.getElementById('inquiry-form');
+            const inquiryFormView = document.getElementById('inquiry-form-view');
+            const inquirySuccessView = document.getElementById('inquiry-success-view');
+            const inquiryError = document.getElementById('inq-error');
+            const inquirySummary = document.getElementById('inquiry-summary');
+            const inquiryResetBtn = document.getElementById('inquiry-reset-btn');
+
+            if (inquiryForm) {
+                inquiryForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const name = document.getElementById('inq-name').value.trim();
+                    const email = document.getElementById('inq-email').value.trim();
+                    const type = document.getElementById('inq-type').value;
+                    const budget = document.getElementById('inq-budget').value;
+                    const message = document.getElementById('inq-message').value.trim();
+
+                    if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message) {
+                        inquiryError.textContent = 'Please enter your name, a valid email address, and a brief project description.';
+                        inquiryError.hidden = false;
+                        return;
+                    }
+
+                    inquiryError.hidden = true;
+                    inquirySummary.textContent =
+                        'Thanks, ' + name + '! Your ' + type + ' brief (' + budget + ') is queued for review. A confirmation note will go to ' + email + '.';
+                    inquiryFormView.hidden = true;
+                    inquirySuccessView.hidden = false;
+                    showToast('Project inquiry sent');
+                });
+            }
+
+            if (inquiryResetBtn) {
+                inquiryResetBtn.addEventListener('click', function () {
+                    inquiryForm.reset();
+                    inquirySuccessView.hidden = true;
+                    inquiryFormView.hidden = false;
+                });
+            }
+
+            // Live San Francisco Time Badge
+            function updateLocalTime() {
+                const el = document.getElementById('local-time');
+                if (!el) return;
+                try {
+                    const fmt = new Intl.DateTimeFormat('en-US', {
+                        timeZone: 'America/Los_Angeles',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                    el.textContent = fmt.format(new Date()) + ' SF';
+                } catch (_err) {
+                    el.textContent = 'PST';
+                }
+            }
+            updateLocalTime();
+            setInterval(updateLocalTime, 60000);
+
+            // Animated Stat Counters
+            const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!prefersReducedMotion) {
+                document.querySelectorAll('[data-counter-target]').forEach(function (el) {
+                    const target = Number(el.getAttribute('data-counter-target'));
+                    const suffix = el.getAttribute('data-counter-suffix') || '';
+                    const duration = 700;
+                    const start = performance.now();
+                    function tick(now) {
+                        const progress = Math.min((now - start) / duration, 1);
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        el.textContent = Math.max(1, Math.round(eased * target)) + suffix;
+                        if (progress < 1) requestAnimationFrame(tick);
+                    }
+                    requestAnimationFrame(tick);
+                });
+            }
+
+            // Initial Render
+            renderSkills();
+            renderProjects();
+        })();
+    </script>
+    <script src="glow-cursor.js"></script>
+    <script src="light-droplets.js"></script>
+    <script>
+        (function () {
+            const overlay = document.getElementById('glow-cursor-overlay');
+            const canvas = document.getElementById('glow-cursor-canvas');
+            if (typeof window.createGlowCursor === 'function' && overlay && canvas) {
+                window.glowCursorInstance = window.createGlowCursor(overlay, canvas, {
+                    color: '#43C265',
+                    secondaryColor: '#00873A',
+                    intensity: 1.3,
+                    trailWidth: 3,
+                    linger: 1.4,
+                    glow: 1.2,
+                    hotspot: 0.8,
+                    followSpeed: 0.6,
+                    grain: 0,
+                    clickBurst: true,
+                    quality: 'high',
+                    theme: 'dark',
+                    blendMode: 'screen',
+                    maxDevicePixelRatio: 2,
+                    enabled: true
+                });
+            }
+
+            const heroSection = document.getElementById('hero-section');
+            const dropletsCanvas = document.getElementById('light-droplets-canvas');
+            if (typeof window.createLightDroplets === 'function' && heroSection && dropletsCanvas) {
+                window.lightDropletsInstance = window.createLightDroplets(heroSection, dropletsCanvas, {
+                    color: '#43C265',
+                    secondaryColor: '#00873A',
+                    highlightColor: '#C5FFC8',
+                    speed: 0.3,
+                    density: 1,
+                    maxDevicePixelRatio: 2,
+                    enabled: true
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
